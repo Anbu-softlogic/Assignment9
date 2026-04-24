@@ -1,0 +1,66 @@
+1.Explain about API and its various status code:
+ANS:
+  What is an API?
+
+API (Application Programming Interface) is a set of rules that allows one software application to interact with another.
+For Example;
+Think of API like a waiter in a restaurant:
+
+You (client) place an order
+Waiter (API) takes it to the kitchen (server)
+Kitchen prepares food and sends it back through the waiter.
+
+How API Works:
+Client sends request (mobile app, browser)
+API receives request
+Server processes it
+Response is sent back with data + status code
+
+Types of API Requests (HTTP Methods)
+GET → Retrieve data
+POST → Create new data
+PUT → Update existing data
+DELETE → Remove data
+
+Ex:
+  Types of API Requests (HTTP Methods)
+GET → Retrieve data
+POST → Create new data
+PUT → Update existing data
+DELETE → Remove data
+
+Important Codes:
+200 OK
+Most common success response
+Data is returned
+201 Created
+New resource created (used in POST)
+202 Accepted
+Request accepted but not completed yet
+204 No Content
+Success but no data returned
+
+
+2.HTTP Methods in API:
+
+HTTP methods define what action you want to perform on a resource (data) in a web server.
+
+A resource can be:
+
+User data
+Product data
+Order data
+Any database record
+
+Characteristics:
+No data is changed on the server
+Only fetches information
+Safe operation (no side effects)
+Can be cached (stored temporarily in browser/server)
+
+Method       	Action	    Data Change	       Request Body   	Example
+GET       	Read data   	❌ No                 	No           Fetch user
+POST	     Create data  	✅ Yes	                 Yes	     Add user
+PUT     	Replace data	  ✅ Yes (full)           Yes      	Update full profile
+PATCH   	Partial update	✅ Yes (partial)       	Yes     	Update age only
+DELETE    Remove data	    ✅ Yes	                 No     	Delete user
